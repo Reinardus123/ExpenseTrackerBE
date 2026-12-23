@@ -9,5 +9,6 @@ import lombok.Setter;
 @AllArgsConstructor
 public class AuthResponse {
 
+    private String username;
     private String token;
 }

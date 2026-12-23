@@ -53,7 +53,7 @@ public class AuthServiceImpl implements AuthService {
                 .orElseThrow(() -> new IllegalArgumentException("Username or password incorrect"));
         String jwtToken = jwtService.generateToken(new HashMap<>(), user);
 
-        return new AuthResponse(jwtToken);
+        return new AuthResponse(user.getUsername(), jwtToken);
     }
 
 
