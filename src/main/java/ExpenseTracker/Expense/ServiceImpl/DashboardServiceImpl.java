@@ -41,7 +41,7 @@ public class DashboardServiceImpl implements DashboardService {
 
             else if(type == TransactionType.EXPENSE){
                 BigDecimal expense = (BigDecimal) transaction[1];
-                totalIncome = totalExpense.add(expense);
+                totalExpense = totalExpense.add(expense);
             }
         }
 
